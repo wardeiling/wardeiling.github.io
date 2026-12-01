@@ -1,35 +1,35 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://wardeiling.github.io/projects/bsc/bachelor-thesis.html</loc>
-    <lastmod>2026-11-01T10:16:09.732Z</lastmod>
+    <loc>https://wardeiling.github.io/projects/msc/genes-to-tumors.html</loc>
+    <lastmod>2026-12-01T20:42:58.650Z</lastmod>
   </url>
   <url>
     <loc>https://wardeiling.github.io/projects/msc/liss-imputation.html</loc>
-    <lastmod>2026-11-01T10:16:09.733Z</lastmod>
+    <lastmod>2026-12-01T20:42:58.650Z</lastmod>
   </url>
   <url>
-    <loc>https://wardeiling.github.io/projects/msc/master-thesis.html</loc>
-    <lastmod>2026-11-01T10:16:09.733Z</lastmod>
-  </url>
-  <url>
-    <loc>https://wardeiling.github.io/projects.html</loc>
-    <lastmod>2026-11-01T10:16:09.730Z</lastmod>
+    <loc>https://wardeiling.github.io/projects/bsc/bachelor-thesis.html</loc>
+    <lastmod>2026-12-01T20:42:58.649Z</lastmod>
   </url>
   <url>
     <loc>https://wardeiling.github.io/index.html</loc>
-    <lastmod>2026-11-01T10:16:09.730Z</lastmod>
+    <lastmod>2026-12-01T20:42:58.648Z</lastmod>
   </url>
   <url>
     <loc>https://wardeiling.github.io/publications.html</loc>
-    <lastmod>2026-11-01T10:16:09.733Z</lastmod>
+    <lastmod>2026-12-01T20:42:58.651Z</lastmod>
   </url>
   <url>
-    <loc>https://wardeiling.github.io/projects/msc/genes-to-tumors.html</loc>
-    <lastmod>2026-11-01T10:16:09.733Z</lastmod>
+    <loc>https://wardeiling.github.io/projects.html</loc>
+    <lastmod>2026-12-01T20:42:58.648Z</lastmod>
   </url>
   <url>
     <loc>https://wardeiling.github.io/projects/msc/bayesian-var.html</loc>
-    <lastmod>2026-11-01T10:16:09.733Z</lastmod>
+    <lastmod>2026-12-01T20:42:58.650Z</lastmod>
+  </url>
+  <url>
+    <loc>https://wardeiling.github.io/projects/msc/master-thesis.html</loc>
+    <lastmod>2026-12-01T20:42:58.651Z</lastmod>
   </url>
 </urlset>
